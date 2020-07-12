@@ -1,0 +1,1 @@
+Permitir que eventos possam ser cadastrados e tenham agenda.
