@@ -1,3 +1,5 @@
+_Permitir que disponibilidade do voluntário e escala de função possam ser cadastradas_
+
 ### Disponibilidade geral
 Todos os voluntários terão a opção de cadastrar disponibilidade geral para todas suas funções atribuídas de todas as equipes em que pertence.
 
