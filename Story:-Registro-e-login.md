@@ -25,14 +25,14 @@ Informações do pre-cadastro:
  - Nome
  - Sobrenome
  - E-mail
- - Área de atuação e função
+ - Área de atuação e função (não vai fazer nesse card)
 
 Informações complementares: 
  - Data de nascimento
  - CPF
  - RG
- - Endereço
+ - Endereço (incluir CEP e etc)
  - Telefone
- - Profissão
- - Formação
+ - Profissão (texto livre)
+ - Formação (texto livre)
  - Senha
