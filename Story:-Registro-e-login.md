@@ -4,7 +4,7 @@ Cadastro será feito a partir de 2 passos:
 
 O primeiro incluirá informações básicas do voluntário e será feito por um usuário já cadastrado a nível de administração.
 
-O segundo incluirá informações adicionais fornecidas pelo próprio usuário sendo cadastrado.
+O segundo incluirá informações adicionais fornecidas pelo próprio usuário sendo cadastrado e confirmação dos termos de aceite.
 
 1. Administrador clica para adicionar novo usuário
 2. Insere informações básicas
@@ -20,3 +20,19 @@ Caso opção de senha esquecida seja solicitada sem o cadastro completo, tratame
 Pontos a serem tratados:
 - Integração com planilhas para criar usuários mais rápido
 - Desativar contas quando voluntário sai
+
+Informações do pre-cadastro:
+ - Nome
+ - Sobrenome
+ - E-mail
+ - Área de atuação e função
+
+Informações complementares: 
+ - Data de nascimento
+ - CPF
+ - RG
+ - Endereço
+ - Telefone
+ - Profissão
+ - Formação
+ - Senha
