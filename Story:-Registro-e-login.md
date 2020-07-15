@@ -36,3 +36,10 @@ Informações complementares:
  - Profissão (texto livre)
  - Formação (texto livre)
  - Senha
+
+Telas a serem desenhadas e desenvolvidas:
+
+ - Login
+ - Finalização cadastro
+ - Esqueleto (Menu, cabeçalho, logo, etc etc, etc)
+ - Administração - Criação de usuário
